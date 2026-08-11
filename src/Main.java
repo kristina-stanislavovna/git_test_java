@@ -16,6 +16,8 @@ public class Main {
         }
         ProductRepository productRepository = new ProductRepositoryImpl(products);
         Product product = productRepository.findbyId(11);
+        Product product1 = productRepository.findByName("Samsung");
+        System.out.println(product1);
 
 
     }

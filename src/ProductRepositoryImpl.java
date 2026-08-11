@@ -17,4 +17,15 @@ public class ProductRepositoryImpl implements ProductRepository{
         }
         return x;
     }
+
+    @Override
+    public Product findByName(String name) {
+        Product x = null;
+        for (Product product : products) {
+            if (product.getName().equals(name)) {
+                x = product;
+            }
+        }
+        return x;
+    }
 }

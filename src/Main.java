@@ -14,5 +14,9 @@ public class Main {
             double tax = Product.tax(product.getPrice());
             System.out.println(product.getName() + " " + product.getPrice() + "$ " + "with %: " + tax);
         }
+        ProductRepository productRepository = new ProductRepositoryImpl(products);
+        Product product = productRepository.findbyId(11);
+
+
     }
 }

@@ -1,3 +1,4 @@
+import java.util.ArrayList;
 import java.util.List;
 
 public class ProductRepositoryImpl implements ProductRepository{
@@ -34,6 +35,17 @@ public class ProductRepositoryImpl implements ProductRepository{
         for (Product product : products) {
             if (product.getName().equals(name)) {
                 x = product;
+            }
+        }
+        return x;
+    }
+
+    @Override
+    public List<Product> findByType(Type type) {
+        List<Product> x = new ArrayList<>();
+        for (Product product : products) {
+            if (product.getType().equals(type)) {
+                x.add(product);
             }
         }
         return x;

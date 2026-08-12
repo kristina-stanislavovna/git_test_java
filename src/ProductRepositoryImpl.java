@@ -1,3 +1,4 @@
+import java.util.ArrayList;
 import java.util.List;
 
 public class ProductRepositoryImpl implements ProductRepository{
@@ -37,5 +38,12 @@ public class ProductRepositoryImpl implements ProductRepository{
             }
         }
         return x;
+    }
+
+    @Override
+    public List<Product> findByType(Type type) {
+        return products.stream()
+                .filter(e -> e.getType() == type)
+                .toList();
     }
 }

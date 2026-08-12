@@ -42,12 +42,12 @@ public class ProductRepositoryImpl implements ProductRepository{
 
     @Override
     public List<Product> findByType(Type type) {
-        List<Product> x = new ArrayList<>();
-        for (Product product : products) {
-            if (product.getType().equals(type)) {
-                x.add(product);
+        List<Product> findByType = new ArrayList<>();
+        for (int i = 0; i < products.size(); i++) {
+            if (products.get(i).getType() == type) {
+                findByType.add(products.get(i));
             }
         }
-        return x;
+        return findByType;
     }
 }

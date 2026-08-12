@@ -20,6 +20,7 @@ public class Main {
         System.out.println(product1);
 
         System.out.println("Hello :)");
+        System.out.println("How are you?");
 
 
     }
